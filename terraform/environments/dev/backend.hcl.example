@@ -1,0 +1,10 @@
+# Copy this file to backend.hcl (git-ignored) and populate with your state storage details.
+# Initialize with: terraform init -backend-config=backend.hcl
+
+resource_group_name  = "rg-tfstate-core-dev-eus"
+storage_account_name = "sttfstatecoredeveus01"
+container_name       = "tfstate"
+key                  = "landing-zone/dev.terraform.tfstate"
+use_azuread_auth     = true
+subscription_id      = "00000000-0000-0000-0000-000000000000"
+tenant_id            = "00000000-0000-0000-0000-000000000000"

@@ -1,0 +1,20 @@
+# Local .terraform directories
+**/.terraform/*
+
+# State files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive/local overrides and real backend configs
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+backend.hcl
+*.secret.tfvars
+.terraformrc
+terraform.rc
